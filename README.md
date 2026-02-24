@@ -2,7 +2,7 @@
 
 I build robots, break things, fix them, and write it down.
 
-컴퓨터공학과 입학 예정 / 로봇 개발 인턴  
+숭실대학교 컴퓨터공학부 1학년 / 로봇 개발 인턴  
 
 ROS2, 제어, 비전, 임베디드, 그리고 "실제로 움직이는 것"에 진심입니다.
 
