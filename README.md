@@ -1,4 +1,4 @@
-# sugarcube 🍬 | robotics in progress 🤖
+# sugarcube | robotics in progress
 
 I build robots, break things, fix them, and write it down.
 
@@ -11,9 +11,6 @@ ROS2, 제어, 비전, 임베디드, 그리고 "실제로 움직이는 것"에 �
 ## Current Focus
 
 - ROS2 robot control
-
 - vision + sensor integration
-- 
 - robotics app / web connection
-- 
 - reliable demos & reproducible experiments# SugarCube
