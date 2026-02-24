@@ -1,16 +1,16 @@
 # sugarcube | robotics in progress
 
-I build robots, break things, fix them, and write it down.
 
 숭실대학교 컴퓨터공학부 1학년 / 로봇 개발 인턴  
 
-ROS2, 제어, 비전, 임베디드, 그리고 "실제로 움직이는 것"에 진심입니다.
+Python, C 언어 문제풀기
 
-> 작은 프로젝트라도 끝까지 구현하고, 다시 실행 가능하게 정리합니다.
+ROS2, 제어, 비전, 임베디드, 그리고 "실제로 움직이는 것"에 관심있습니다.
+
 
 ## Current Focus
 
+- C excersices
 - ROS2 robot control
 - vision + sensor integration
 - robotics app / web connection
-- reliable demos & reproducible experiments# SugarCube
